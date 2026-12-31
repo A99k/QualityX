@@ -1,0 +1,21 @@
+Test_ID,Module,Scenario,Precondition,Test_Steps,Expected_Result,Priority,Status
+TC001,Login,Valid login,User is on login page,Enter valid username and password and click Login,User should navigate to products page,High,Not Run
+TC002,Login,Invalid password,User is on login page,Enter valid username and invalid password,Error message should appear,High,Not Run
+TC003,Login,Invalid username,User is on login page,Enter invalid username and valid password,Error message should appear,High,Not Run
+TC004,Login,Empty credentials,User is on login page,Click Login without entering credentials,Validation error should appear,High,Not Run
+TC005,Login,Empty password,User is on login page,Enter username and leave password empty,Validation error should appear,High,Not Run
+TC006,Login,Locked user,User is on login page,Login using locked user credentials,Locked user error should appear,High,Not Run
+TC007,Login,Logout,User is logged in,Click menu and select Logout,User should return to login page,Medium,Not Run
+TC008,Products,Product listing,User is logged in,Open products page,Products should be displayed,High,Not Run
+TC009,Products,Product details,User is on products page,Click a product name,Correct product details should appear,Medium,Not Run
+TC010,Products,Sort low to high,User is on products page,Select Price Low to High,Products should be sorted ascending,Medium,Not Run
+TC011,Products,Sort high to low,User is on products page,Select Price High to Low,Products should be sorted descending,Medium,Not Run
+TC012,Cart,Add product,User is on products page,Click Add to Cart,Product should be added to cart,High,Not Run
+TC013,Cart,Remove product,Product is in cart,Click Remove,Product should be removed from cart,High,Not Run
+TC014,Cart,Cart badge,User adds one product,Observe cart badge,Cart badge should show 1,Medium,Not Run
+TC015,Cart,Empty cart,User is on cart page,Open cart without adding products,Cart should show no products,Medium,Not Run
+TC016,Checkout,Checkout navigation,Product is in cart,Click Checkout,Checkout information page should open,High,Not Run
+TC017,Checkout,Empty customer details,User is on checkout information page,Click Continue without entering details,Validation error should appear,High,Not Run
+TC018,Checkout,Valid customer details,User is on checkout information page,Enter valid details and continue,Overview page should appear,High,Not Run
+TC019,Checkout,Complete order,User is on checkout overview page,Click Finish,Order confirmation should appear,High,Not Run
+TC020,Checkout,Cancel checkout,User is on checkout information page,Click Cancel,User should return to cart,Medium,Not Run
